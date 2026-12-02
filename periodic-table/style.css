@@ -1,0 +1,34 @@
+/* 全体の配色と横長画面向けの配置 */
+* { box-sizing: border-box; }
+body { margin: 0; font: 15px system-ui, sans-serif; color: #19354b; background: #f4f7fa; }
+main { max-width: 1600px; margin: auto; padding: 20px; }
+header p { margin: 0; color: #426d90; }
+h1 { margin: 4px 0 16px; font-size: 28px; }
+.controls, #legend { display: flex; flex-wrap: wrap; gap: 16px; margin: 10px 0; align-items: center; }
+select { font: inherit; padding: 5px; }
+.swatch { display: inline-block; width: 20px; height: 16px; border: 1px solid #889; vertical-align: middle; margin-right: 6px; }
+.note, footer { font-size: 12px; }
+.scroll { overflow-x: auto; }
+/* 18族を18列に対応させる */
+#table { display: grid; grid-template-columns: repeat(18, minmax(0, 1fr)); gap: 3px; min-width: 820px; }
+#table.full { min-width: 1250px; }
+.element, .placeholder { border: 1px solid #9ba9b5; border-radius: 3px; color: #15232d; min-height: 52px; padding: 3px; text-align: left; font: inherit; }
+.element { cursor: pointer; }
+.element:hover, .element:focus-visible, .element.selected { outline: 2px solid #145b91; outline-offset: -2px; }
+.symbol { display: block; font-size: 21px; text-align: center; font-weight: bold; }
+.number, .mass { font-size: 10px; }
+.mass { display: block; overflow-wrap: anywhere; }
+.energy { display: flex; justify-content: space-between; gap: 2px; font-size: 10px; padding: 1px; font-variant-numeric: tabular-nums; }
+.full .element { min-height: 132px; }
+.group { text-align: center; font-size: 11px; }
+.placeholder { display: grid; place-items: center; font-size: 11px; }
+#detail { margin-top: 16px; padding: 14px; background: white; border: 1px solid #bdcbd5; border-radius: 5px; }
+#detail h2 { margin: 0 0 8px; font-size: 20px; }
+#detail table { border-collapse: collapse; min-width: 240px; }
+#detail td, #detail th { padding: 4px 12px; border-bottom: 1px solid #cdd5dc; text-align: left; }
+footer { margin-top: 16px; }
+
+/* 関連する測定事例へのリンク */
+.related-cases { margin-top: 16px; border-top: 1px solid #bdcbd5; padding-top: 12px; }
+.related-cases h3 { font-size: 16px; margin: 0 0 6px; }
+a { color: #145b91; }

@@ -194,7 +194,8 @@ h2 {
     gap: 12px;
 }
 
-.technical-grid div {
+.technical-grid div,
+.technical-grid a {
     background: var(--pale);
     color: var(--primary);
     text-align: center;
@@ -443,3 +444,7 @@ h2 {
 .publication .doi {
     overflow-wrap: anywhere;
 }
+
+/* 公開済みの技術情報へのリンク */
+.technical-grid a { text-decoration: none; border: 1px solid var(--border); }
+.technical-grid a:hover, .technical-grid a:focus-visible { text-decoration: underline; }
